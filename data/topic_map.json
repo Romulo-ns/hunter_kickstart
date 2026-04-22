@@ -1,0 +1,22 @@
+{
+  "church": {
+    "queries": ["small church", "church admin", "pastor tools", "worship leader", "church management"],
+    "subs": ["Christianity", "Reformed", "Pastors", "churchplanting", "worshipleaders"]
+  },
+  "freelancer": {
+    "queries": ["client management", "invoice", "scope creep", "track time", "freelance tools"],
+    "subs": ["freelance", "freelanceWriters", "graphic_design", "webdev"]
+  },
+  "homeschool": {
+    "queries": ["track progress", "lesson plan", "curriculum", "homeschool admin"],
+    "subs": ["homeschool", "homeschoolrecovery"]
+  },
+  "smallbusiness": {
+    "queries": ["spreadsheet", "manually track", "no good tool", "wish there was"],
+    "subs": ["smallbusiness", "Entrepreneur", "kickstarter"]
+  },
+  "indiedev": {
+    "queries": ["analytics", "user feedback", "track usage", "marketing tools"],
+    "subs": ["indiehackers", "SaaS", "startups", "EntrepreneurRideAlong"]
+  }
+}
